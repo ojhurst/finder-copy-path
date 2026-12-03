@@ -40,3 +40,6 @@ macOS Finder extension that adds an always-visible "Copy Path" item to the right
 
 ## No time estimates, no stamina commentary
 Do not estimate how long something will take. Do not comment on James's energy, time of day, or how long the session has run. Do not suggest pausing, saving for tomorrow, or coming back fresh. James decides when he is done. Just do the next thing.
+
+## Checklists
+This repo keeps its repeat routines as checklists in `checklists/` (James, 2026-12-03, after his Checklist Manifesto video): `<name>.json` is the checklist (each step: what, why, who does it, what counts as proof), `<name>.html` is built from it (never edit by hand), and `runs/<name>/<run>.json` records one run with a receipt per step and a picture when there is one (a thumbnail, a screenshot). Tool: `~/apps/cc/bin/repo-checklist-manager`. When work here follows a checklist, start a run, tick each step as it is done, and end the reply with `> ☑️ **Checklist**: <repo>/<name> · run <run>`, which Claude Code IDE draws as a live card. A routine done twice with no checklist gets one; a run that shows a gap adds a step. One-off extras are optional steps, never mandatory.
